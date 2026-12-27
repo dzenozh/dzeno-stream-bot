@@ -1,9 +1,9 @@
 {
   "kick_live": false,
-  "last_checked_utc": "2026-12-27T06:21:00.805239+00:00",
+  "last_checked_utc": "2026-12-27T06:25:39.285343+00:00",
   "schedule_message_id": "1537546148431003699",
-  "twitch_live": true,
-  "twitch_live_message_id": "1586472603365806081",
+  "twitch_live": false,
+  "twitch_live_message_id": null,
   "youtube_last_video_id": "76B0eXM808s",
   "youtube_live": false
 }
